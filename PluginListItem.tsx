@@ -27,7 +27,7 @@ export function PluginListItem(
         items: object[],
         index: number,
         actionButton?: ReactElement,
-        buttons?: ReactElement,
+        buttons?: ReactElement[],
         moveItem(item: object, shift: number): void,
         removeItem(item: object): void,
         labelProps?: object
